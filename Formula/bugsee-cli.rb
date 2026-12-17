@@ -1,25 +1,25 @@
 class BugseeCli < Formula
   desc "Bugsee CLI — cross-platform symbol collection, conversion, and upload."
   homepage "https://github.com/bugsee/bugsee-cli"
-  version "0.9.0"
+  version "0.10.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/bugsee/bugsee-cli/releases/download/v0.9.0/bugsee-cli-aarch64-apple-darwin.tar.xz"
-      sha256 "2b3b9726f145b5417436d0673acf4f616eb4feb76e5cbfe3e19a885d323ca6af"
+      url "https://github.com/bugsee/bugsee-cli/releases/download/v0.10.0/bugsee-cli-aarch64-apple-darwin.tar.xz"
+      sha256 "3e49fe32424959e41cf5127994021535dbefcabc7170425d4ff395fd484909d0"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/bugsee/bugsee-cli/releases/download/v0.9.0/bugsee-cli-x86_64-apple-darwin.tar.xz"
-      sha256 "f801eab2e52a0a1f29ae945620ea05de38fe560bff06b9e350294d083345b11f"
+      url "https://github.com/bugsee/bugsee-cli/releases/download/v0.10.0/bugsee-cli-x86_64-apple-darwin.tar.xz"
+      sha256 "90e904b16cc8b4cd00decbb8c935eec0cf3d73a542decbf057b791313985a735"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/bugsee/bugsee-cli/releases/download/v0.9.0/bugsee-cli-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "88d20393c1ed3bdd3eb7751e25805eb5eef6e8693da65aba519e168bc52cc40c"
+      url "https://github.com/bugsee/bugsee-cli/releases/download/v0.10.0/bugsee-cli-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "f6bbead3005752788054b49f5ba8760c51911396e9873e5f6ba8766224321442"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/bugsee/bugsee-cli/releases/download/v0.9.0/bugsee-cli-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "e5bb65a83006799d642556c92a1a08ee85ee54a9cac480aea5338e636f4fb422"
+      url "https://github.com/bugsee/bugsee-cli/releases/download/v0.10.0/bugsee-cli-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "d48e8af30b02b08cf8117c64b191f60c1f69053148b63f8aa1fdd71d3eaeaa13"
     end
   end
   license "MIT"
